@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="salesTitle">
+  <title id="salesTitle">Sales and Distribution</title>
+  <rect x="8" y="10" width="48" height="44" rx="6" fill="#0f2340" stroke="#62a7ff" stroke-width="2"/>
+  <path d="M16 42h8v-9h8v9h8v-14h8" fill="none" stroke="#9fd0ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 23h34M15 29h24" stroke="#7fb8ff" stroke-width="2"/>
+</svg>

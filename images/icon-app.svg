@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="appTitle">
+  <title id="appTitle">Mobile Management App</title>
+  <rect x="14" y="6" width="36" height="52" rx="8" fill="#0f2340" stroke="#62a7ff" stroke-width="2"/>
+  <rect x="20" y="13" width="24" height="33" rx="3" fill="#16365f"/>
+  <circle cx="32" cy="51" r="3" fill="#9fd0ff"/>
+  <path d="M24 28h16M24 23h16M24 33h12" stroke="#9fd0ff" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="consultTitle">
+  <title id="consultTitle">Consulting and Advisory</title>
+  <circle cx="32" cy="22" r="12" fill="#0f2340" stroke="#62a7ff" stroke-width="2"/>
+  <path d="M16 54c2-10 10-16 16-16s14 6 16 16" fill="#16365f" stroke="#62a7ff" stroke-width="2"/>
+  <path d="M28 22h8M32 18v8" stroke="#9fd0ff" stroke-width="2" stroke-linecap="round"/>
+</svg>
